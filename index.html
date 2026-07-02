@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K-POP Universe | 한국 대중음악의 세계</title>
+  <meta name="description" content="K-pop의 역사, 아티스트, 문화를 소개하는 홈페이지">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="logo">
+        <span class="logo-icon">♪</span>
+        K-POP Universe
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">소개</a></li>
+        <li><a href="#artists">아티스트</a></li>
+        <li><a href="#charts">차트</a></li>
+        <li><a href="#genres">장르</a></li>
+        <li><a href="#culture">문화</a></li>
+        <li><a href="#timeline">역사</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+      <div class="hero-content container">
+        <p class="hero-badge">Global Music Phenomenon</p>
+        <h1 class="hero-title">
+          <span class="title-line">한국 대중음악</span>
+          <span class="title-line gradient-text">K-POP</span>
+          <span class="title-line">의 세계로</span>
+        </h1>
+        <p class="hero-desc">
+          음악, 퍼포먼스, 패션, 팬 문화가 하나로 어우러진<br>
+          전 세계를 사로잡은 한국의 음악 문화를 만나보세요.
+        </p>
+        <div class="hero-actions">
+          <a href="#about" class="btn btn-primary">탐험하기</a>
+          <a href="#artists" class="btn btn-outline">아티스트 보기</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number" data-target="100">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">국가에서 사랑받는</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="30">0</span><span class="stat-suffix">년+</span>
+            <span class="stat-label">K-pop의 역사</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="1000">0</span><span class="stat-suffix">만+</span>
+            <span class="stat-label">글로벌 팬</span>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About K-POP</span>
+          <h2 class="section-title">K-pop이란?</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <div class="about-icon">🎤</div>
+            <h3>음악</h3>
+            <p>팝, 힙합, R&B, EDM 등 다양한 장르를 융합한 하이브리드 사운드. 중독성 있는 후크와 세련된 프로덕션이 특징입니다.</p>
+          </div>
+          <div class="about-card reveal">
+            <div class="about-icon">💃</div>
+            <h3>퍼포먼스</h3>
+            <p>칼군무와 정교한 안무, 무대 연출까지. 시각적 완성도가 높은 퍼포먼스는 K-pop의 핵심 경쟁력입니다.</p>
+          </div>
+          <div class="about-card reveal">
+            <div class="about-icon">✨</div>
+            <h3>비주얼</h3>
+            <p>뮤직비디오, 패션, 콘셉트 아트까지 통합된 비주얼 아이덴티티로 강렬한 인상을 남깁니다.</p>
+          </div>
+          <div class="about-card reveal">
+            <div class="about-icon">💜</div>
+            <h3>팬 문화</h3>
+            <p>응원봉, 팬미팅, 팬카페, 스트리밍 파티 등 팬과 아티스트가 함께 성장하는 독특한 문화가 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section artists" id="artists">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Artists</span>
+          <h2 class="section-title">대표 아티스트</h2>
+          <p class="section-desc">세계 무대를 빛낸 K-pop 아티스트들</p>
+        </div>
+        <div class="artist-grid">
+          <article class="artist-card reveal" data-color="#ff6b9d">
+            <div class="artist-visual">
+              <img src="images/artists/bts.jpg" alt="BTS" loading="lazy" width="160" height="160">
+            </div>
+            <div class="artist-info">
+              <h3>BTS</h3>
+              <p class="artist-debut">2013 데뷔</p>
+              <p>빌보드 1위, 그래미 후보 등 글로벌 성과를 이끈 그룹. 자기 사랑과 사회적 메시지로 전 세계 팬과 공감합니다.</p>
+              <div class="artist-tags">
+                <span>힙합</span>
+                <span>팝</span>
+                <span>R&B</span>
+              </div>
+            </div>
+          </article>
+          <article class="artist-card reveal" data-color="#a855f7">
+            <div class="artist-visual">
+              <img src="images/artists/blackpink.jpg" alt="BLACKPINK" loading="lazy" width="160" height="160">
+            </div>
+            <div class="artist-info">
+              <h3>BLACKPINK</h3>
+              <p class="artist-debut">2016 데뷔</p>
+              <p>코첼라 헤드라이너, 유튜브 최다 조회수 등 K-pop 걸그룹의 글로벌 아이콘. 강렬한 퍼포먼스와 패션이 매력적입니다.</p>
+              <div class="artist-tags">
+                <span>힙합</span>
+                <span>EDM</span>
+                <span>팝</span>
+              </div>
+            </div>
+          </article>
+          <article class="artist-card reveal" data-color="#22d3ee">
+            <div class="artist-visual">
+              <img src="images/artists/newjeans.jpg" alt="NewJeans" loading="lazy" width="160" height="160">
+            </div>
+            <div class="artist-info">
+              <h3>NEWJEANS</h3>
+              <p class="artist-debut">2022 데뷔</p>
+              <p>Y2K 감성과 미니멀한 사운드로 새로운 K-pop 트렌드를 제시. 젊은 세대의 감성을 대표하는 4세대 걸그룹입니다.</p>
+              <div class="artist-tags">
+                <span>R&B</span>
+                <span>팝</span>
+                <span>얼터너티브</span>
+              </div>
+            </div>
+          </article>
+          <article class="artist-card reveal" data-color="#f59e0b">
+            <div class="artist-visual">
+              <img src="images/artists/straykids.jpg" alt="Stray Kids" loading="lazy" width="160" height="160">
+            </div>
+            <div class="artist-info">
+              <h3>Stray Kids</h3>
+              <p class="artist-debut">2018 데뷔</p>
+              <p>자작곡과 강렬한 퍼포먼스로 글로벌 팬덤을 구축. '스테이'와 함께 성장하는 4세대 보이그룹의 대표주자입니다.</p>
+              <div class="artist-tags">
+                <span>힙합</span>
+                <span>EDM</span>
+                <span>록</span>
+              </div>
+            </div>
+          </article>
+          <article class="artist-card reveal" data-color="#10b981">
+            <div class="artist-visual">
+              <img src="images/artists/seventeen.jpg" alt="SEVENTEEN" loading="lazy" width="160" height="160">
+            </div>
+            <div class="artist-info">
+              <h3>SEVENTEEN</h3>
+              <p class="artist-debut">2015 데뷔</p>
+              <p>자체 제작 아이돌로 알려진 13인조 그룹. 칼군무와 다채로운 음악으로 '퍼포먼스 팀'의 정점을 보여줍니다.</p>
+              <div class="artist-tags">
+                <span>팝</span>
+                <span>힙합</span>
+                <span>발라드</span>
+              </div>
+            </div>
+          </article>
+          <article class="artist-card reveal" data-color="#ec4899">
+            <div class="artist-visual">
+              <img src="images/artists/aespa.jpg" alt="aespa" loading="lazy" width="160" height="160">
+            </div>
+            <div class="artist-info">
+              <h3>aespa</h3>
+              <p class="artist-debut">2020 데뷔</p>
+              <p>메타버스와 AI 아바타 콘셉트로 K-pop의 미래를 제시. 독창적인 세계관과 퓨처리스틱 사운드가 특징입니다.</p>
+              <div class="artist-tags">
+                <span>EDM</span>
+                <span>팝</span>
+                <span>실험적</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section charts" id="charts">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Charts</span>
+          <h2 class="section-title">최신 차트 현황</h2>
+          <p class="section-desc">국내 음원 차트와 Billboard Korea Global K-Songs 순위</p>
+        </div>
+
+        <div class="charts-grid">
+          <div class="chart-panel reveal">
+            <div class="chart-panel-header">
+              <span class="chart-flag">🇰🇷</span>
+              <div>
+                <h3>국내 주요 차트</h3>
+                <p class="chart-source">멜론(Melon) · 써클(Circle) 디지털 차트</p>
+              </div>
+            </div>
+            <p class="chart-intro">국내 스트리밍·다운로드를 종합한 대표 차트에서 상위권을 다투는 곡들입니다.</p>
+            <ol class="chart-rank-list">
+              <li class="chart-rank-item rank-1">
+                <span class="rank-num">1</span>
+                <div class="rank-info">
+                  <span class="rank-song">Do your dance</span>
+                  <span class="rank-artist">RIIZE</span>
+                </div>
+                <span class="rank-badge">멜론 강세</span>
+              </li>
+              <li class="chart-rank-item">
+                <span class="rank-num">2</span>
+                <div class="rank-info">
+                  <span class="rank-song">VIRAL</span>
+                  <span class="rank-artist">BOYNEXTDOOR</span>
+                </div>
+              </li>
+              <li class="chart-rank-item">
+                <span class="rank-num">3</span>
+                <div class="rank-info">
+                  <span class="rank-song">REDRED</span>
+                  <span class="rank-artist">CORTIS</span>
+                </div>
+                <span class="rank-badge">차트 1위</span>
+              </li>
+            </ol>
+            <p class="chart-note">써클 주간 차트에서도 위 곡들이 상위권 경쟁을 이어가고 있습니다.</p>
+          </div>
+
+          <div class="chart-panel reveal">
+            <div class="chart-panel-header">
+              <span class="chart-flag">🌍</span>
+              <div>
+                <h3>Billboard Korea Global K-Songs</h3>
+                <p class="chart-source">2026년 7월 4일 기준</p>
+              </div>
+            </div>
+            <p class="chart-intro">전 세계에서 주목받는 K-pop 곡들의 글로벌 차트 순위입니다.</p>
+            <ol class="chart-rank-list">
+              <li class="chart-rank-item rank-1">
+                <span class="rank-num">1</span>
+                <div class="rank-info">
+                  <span class="rank-song">SWIM</span>
+                  <span class="rank-artist">BTS</span>
+                </div>
+              </li>
+              <li class="chart-rank-item">
+                <span class="rank-num">2</span>
+                <div class="rank-info">
+                  <span class="rank-song">Golden</span>
+                  <span class="rank-artist">HUNTR/X</span>
+                </div>
+              </li>
+              <li class="chart-rank-item">
+                <span class="rank-num">3</span>
+                <div class="rank-info">
+                  <span class="rank-song">ICONIC BY MISTAKE</span>
+                </div>
+              </li>
+              <li class="chart-rank-item">
+                <span class="rank-num">4</span>
+                <div class="rank-info">
+                  <span class="rank-song">Come Over</span>
+                </div>
+              </li>
+              <li class="chart-rank-item">
+                <span class="rank-num">5</span>
+                <div class="rank-info">
+                  <span class="rank-song">REDRED</span>
+                  <span class="rank-artist">CORTIS</span>
+                </div>
+              </li>
+              <li class="chart-rank-item">
+                <span class="rank-num">6</span>
+                <div class="rank-info">
+                  <span class="rank-song">APT.</span>
+                  <span class="rank-artist">ROSÉ &amp; Bruno Mars</span>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="spotlight-header reveal">
+          <h3>📈 최근 주목할 만한 아티스트</h3>
+        </div>
+        <div class="spotlight-grid">
+          <article class="spotlight-card reveal">
+            <div class="spotlight-accent" style="--accent: #6366f1"></div>
+            <h4>BOYNEXTDOOR</h4>
+            <p class="spotlight-hit">「VIRAL」</p>
+            <p>멜론 차트 상위권을 유지하며 음악방송에서도 좋은 성적을 기록 중입니다.</p>
+          </article>
+          <article class="spotlight-card reveal">
+            <div class="spotlight-accent" style="--accent: #ef4444"></div>
+            <h4>CORTIS</h4>
+            <p class="spotlight-hit">「REDRED」</p>
+            <p>국내 음원차트 1위를 기록했고, 데뷔 앨범은 Spotify 6억 스트리밍을 돌파하며 글로벌 성장세를 이어가고 있습니다.</p>
+          </article>
+          <article class="spotlight-card reveal">
+            <div class="spotlight-accent" style="--accent: #f472b6"></div>
+            <h4>LE SSERAFIM</h4>
+            <p class="spotlight-hit">「PUREFLOW pt.1」</p>
+            <p>새 앨범이 일본 오리콘 차트 정상에 오르며 일본 시장에서도 강세를 보였습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section genres" id="genres">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Genres</span>
+          <h2 class="section-title">K-pop의 음악 장르</h2>
+        </div>
+        <div class="genre-list">
+          <div class="genre-item reveal">
+            <div class="genre-bar" style="--width: 95%"></div>
+            <div class="genre-label">
+              <span>팝 (Pop)</span>
+              <span>95%</span>
+            </div>
+          </div>
+          <div class="genre-item reveal">
+            <div class="genre-bar" style="--width: 85%"></div>
+            <div class="genre-label">
+              <span>힙합 (Hip-Hop)</span>
+              <span>85%</span>
+            </div>
+          </div>
+          <div class="genre-item reveal">
+            <div class="genre-bar" style="--width: 75%"></div>
+            <div class="genre-label">
+              <span>R&B</span>
+              <span>75%</span>
+            </div>
+          </div>
+          <div class="genre-item reveal">
+            <div class="genre-bar" style="--width: 70%"></div>
+            <div class="genre-label">
+              <span>EDM / 일렉트로닉</span>
+              <span>70%</span>
+            </div>
+          </div>
+          <div class="genre-item reveal">
+            <div class="genre-bar" style="--width: 60%"></div>
+            <div class="genre-label">
+              <span>록 (Rock)</span>
+              <span>60%</span>
+            </div>
+          </div>
+          <div class="genre-item reveal">
+            <div class="genre-bar" style="--width: 55%"></div>
+            <div class="genre-label">
+              <span>발라드 (Ballad)</span>
+              <span>55%</span>
+            </div>
+          </div>
+        </div>
+        <p class="genre-note">* 장르 융합 비율을 시각적으로 표현한 참고 자료입니다.</p>
+      </div>
+    </section>
+
+    <section class="section culture" id="culture">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Culture</span>
+          <h2 class="section-title">K-pop 문화</h2>
+        </div>
+        <div class="culture-grid">
+          <div class="culture-card reveal">
+            <div class="culture-number">01</div>
+            <h3>컴백 (Comeback)</h3>
+            <p>새 앨범 발매와 함께 진행되는 화려한 컴백 무대. 타이틀곡, 수록곡, 뮤직비디오가 동시에 공개됩니다.</p>
+          </div>
+          <div class="culture-card reveal">
+            <div class="culture-number">02</div>
+            <h3>팬덤 & 응원</h3>
+            <p>각 그룹만의 팬덤 이름과 응원봉, 응원 구호. 콘서트에서 빛나는 응원봉 바다는 K-pop의 상징입니다.</p>
+          </div>
+          <div class="culture-card reveal">
+            <div class="culture-number">03</div>
+            <h3>음악 방송</h3>
+            <p>음악중심, 인기가요, M COUNTDOWN 등 주간 음악 방송에서 1위를 다투며 팬들이 실시간으로 응원합니다.</p>
+          </div>
+          <div class="culture-card reveal">
+            <div class="culture-number">04</div>
+            <h3>글로벌 투어</h3>
+            <p>서울을 시작으로 아시아, 유럽, 북미, 남미까지 월드투어. K-pop 콘서트는 전 세계적인 문화 이벤트가 되었습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section timeline" id="timeline">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">History</span>
+          <h2 class="section-title">K-pop 역사</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-year">1990s</div>
+            <div class="timeline-content">
+              <h3>1세대의 시작</h3>
+              <p>서태지와 아이들, H.O.T, 젝스키스 등이 등장하며 한국 아이돌 시스템의 기반을 마련했습니다.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-year">2000s</div>
+            <div class="timeline-content">
+              <h3>한류의 확산</h3>
+              <p>동방신기, 빅뱅, 소녀시대, 원더걸스 등이 아시아를 넘어 세계에 K-pop을 알렸습니다.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-year">2010s</div>
+            <div class="timeline-content">
+              <h3>글로벌 돌파</h3>
+              <p>싸이의 '강남스타일', BTS, BLACKPINK 등이 빌보드와 유튜브를 통해 세계 시장을 정복했습니다.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-year">2020s</div>
+            <div class="timeline-content">
+              <h3>새로운 시대</h3>
+              <p>4세대 아이돌의 부상, 메타버스 콘셉트, 글로벌 콜라보레이션으로 K-pop은 계속 진화하고 있습니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <div class="container">
+        <div class="cta-box reveal">
+          <h2>K-pop의 세계에 빠져보세요</h2>
+          <p>음악은 언어를 넘어 모두를 하나로 연결합니다.</p>
+          <a href="#artists" class="btn btn-primary">아티스트 둘러보기</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">♪</span>
+          <span>K-POP Universe</span>
+        </div>
+        <p class="footer-text">한국 대중음악의 아름다움을 전 세계에 소개합니다.</p>
+        <p class="footer-copy">&copy; 2026 K-POP Universe. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
